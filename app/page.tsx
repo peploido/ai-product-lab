@@ -54,7 +54,7 @@ export default function Home() {
   return (
     <main>
       <nav className="nav shell">
-        <a className="brand" href="#top" aria-label="Kasia Szenajch home"><span className="brand-mark">K.</span><span>KASIA SZENAJCH</span></a>
+        <a className="brand" href="#top" aria-label="Kasia Szenajch home"><span className="brand-mark">K.</span><span>KATARZYNA SZENAJCH</span></a>
         <div className="nav-links">
           <a href="#work">Selected work</a>
           <a href="#approach">Approach</a>
@@ -64,9 +64,9 @@ export default function Home() {
 
       <section className="hero shell" id="top">
         <div className="hero-kicker"><span className="pulse" /> INDEPENDENT AI PRODUCT LAB <span className="kicker-line" /> 2026</div>
-        <h1>From product<br />thinking to <em>working</em><br />AI experiences<span className="period">.</span></h1>
+        <h1>I’m Katarzyna<br /><em>Szenajch.</em></h1>
         <div className="hero-bottom">
-          <p className="hero-intro">I’m Kasia — a Senior Product Manager exploring what happens when product strategy meets hands-on AI building. I turn ideas into useful, testable products: fast.</p>
+          <p className="hero-intro">I’m a Senior Product Manager at Housecall Pro. I build and test AI-powered products, from the first idea to a working prototype.</p>
           <div className="hero-meta">
             <div className="meta-label">FOCUS AREAS</div>
             <div>AI-native product development</div>
@@ -80,15 +80,15 @@ export default function Home() {
       <section className="manifesto">
         <div className="shell manifesto-inner">
           <span className="section-index">01 / THE LAB</span>
-          <p>Not a collection of concepts.<br /><span>A collection of things that work.</span></p>
-          <div className="manifesto-aside">A hands-on space to explore AI as a product capability — from the first user problem to an experience you can actually try.</div>
+          <p>AI products I’ve<br /><span>designed and built.</span></p>
+          <div className="manifesto-aside">A selection of personal projects and experiments. Open a live demo or explore the code.</div>
         </div>
       </section>
 
       <section className="work shell" id="work">
         <div className="section-heading">
-          <div><span className="section-index">02 / SELECTED EXPERIMENTS</span><h2>Built to be<br /><em>experienced.</em></h2></div>
-          <p>Four explorations. Different problems, interfaces and AI patterns — united by a bias towards making ideas tangible.</p>
+          <div><span className="section-index">02 / PROJECTS</span><h2>Selected<br /><em>work.</em></h2></div>
+          <p>Four projects using AI in different ways.</p>
         </div>
 
         <div className="project-list">
@@ -120,9 +120,9 @@ export default function Home() {
 
       <section className="approach" id="approach">
         <div className="shell approach-grid">
-          <div><span className="section-index">03 / HOW I BUILD</span><h2>Product mindset.<br /><em>Builder energy.</em></h2></div>
+          <div><span className="section-index">03 / APPROACH</span><h2>How I<br /><em>work.</em></h2></div>
           <div className="approach-content">
-            <p className="approach-lead">I’m interested in the space between “AI could do this” and “someone can use this”.</p>
+            <p className="approach-lead">I combine product management with hands-on prototyping.</p>
             <div className="principles">
               <div><span>01</span><section><h4>Start with the problem</h4><p>Find the user need, define the value and make the smallest useful version.</p></section></div>
               <div><span>02</span><section><h4>Prototype to learn</h4><p>Use AI-assisted development to move from hypothesis to a working interaction quickly.</p></section></div>
@@ -136,8 +136,8 @@ export default function Home() {
       <section className="about shell">
         <span className="section-index">04 / ABOUT</span>
         <div className="about-content">
-          <h2>Product manager<br />by craft. <em>Builder by curiosity.</em></h2>
-          <p>I’m a Senior Product Manager at Housecall Pro, working on B2B SaaS products for service businesses. This lab is where I take that product mindset into my own AI experiments — getting hands-on with emerging tools, testing interaction patterns and shipping small products end to end.</p>
+          <h2>Product manager.<br /><em>Hands-on builder.</em></h2>
+          <p>I’m a Senior Product Manager at Housecall Pro, where I work on B2B SaaS products for service businesses. Outside work, I build small AI-powered applications to explore ideas, learn new tools and test product experiences.</p>
           <div className="about-links">
             <a href="https://www.linkedin.com/in/szenajch/" target="_blank" rel="noreferrer">LinkedIn <Arrow /></a>
             <a href="https://github.com/peploido" target="_blank" rel="noreferrer">GitHub <Arrow /></a>
@@ -147,9 +147,9 @@ export default function Home() {
 
       <footer className="footer">
         <div className="shell footer-inner">
-          <div><span className="footer-kicker">HAVE A PRODUCT CHALLENGE?</span><h2>Let’s make<br /><em>something useful.</em></h2></div>
+          <div><span className="footer-kicker">GET IN TOUCH</span><h2>Have a role<br /><em>or idea in mind?</em></h2></div>
           <a className="footer-contact" href="https://www.linkedin.com/in/szenajch/" target="_blank" rel="noreferrer">Get in touch <Arrow /></a>
-          <div className="footer-bottom"><span>© 2026 KASIA SZENAJCH</span><span>AI PRODUCT LAB · RAPID PROTOTYPING & SHIPPED EXPERIMENTS</span><a href="#top">BACK TO TOP ↑</a></div>
+          <div className="footer-bottom"><span>© 2026 KASIA SZENAJCH</span><span>PRODUCT MANAGEMENT · AI · PROTOTYPING</span><a href="#top">BACK TO TOP ↑</a></div>
         </div>
       </footer>
     </main>

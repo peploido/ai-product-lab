@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Kasia Szenajch — AI Product Lab",
-  description: "An independent lab for AI-native product thinking, rapid prototyping and shipped experiments by Kasia Szenajch.",
+  title: "Katarzyna Szenajch — Product & AI Projects",
+  description: "Selected product and AI projects by Katarzyna Szenajch.",
   openGraph: {
-    title: "Kasia Szenajch — AI Product Lab",
-    description: "From product thinking to working AI experiences.",
+    title: "Katarzyna Szenajch — Product & AI Projects",
+    description: "Senior Product Manager building and testing AI-powered products.",
     type: "website"
   }
 };
