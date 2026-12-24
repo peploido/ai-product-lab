@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Katarzyna Szenajch, product and AI work</title>
+<meta name="claude:search" content="A portfolio page for Katarzyna Szenajch, a senior product manager, showing five AI solutions with live demos and source links. Bold design with large type, gradients and project visuals.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#0d0d12;--card:#f2f2f5;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d0d12;--ink:#fff;--card:#1c1c25;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d0d12;--ink:#fff;--card:#1c1c25;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:500 1.2rem/1.55 Manrope,system-ui,sans-serif}
+.w{max-width:1160px;margin:auto;padding:0 24px}
+a{color:inherit}
+a:focus-visible{outline:3px solid #5b3df5;outline-offset:3px}
+h1,h2,h3{font-weight:800;line-height:1.02;letter-spacing:-.035em}
+h1{font-size:clamp(3rem,9vw,7.5rem)}
+h2{font-size:clamp(2.4rem,6vw,4.5rem);margin-bottom:32px}
+h3{font-size:clamp(2rem,3.6vw,2.8rem);margin-bottom:16px}
+nav{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px;font-weight:800}
+nav a,footer a{text-decoration:none}
+.b{display:inline-block;background:var(--ink);color:var(--bg);padding:14px 28px;border-radius:99px;font-weight:800;text-decoration:none}
+.b.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+header{padding-top:64px;padding-bottom:96px}
+header p{max-width:34ch;font-size:1.5rem;margin-top:28px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))}
+article{border-radius:32px;padding:40px;display:flex;flex-direction:column;justify-content:space-between}
+article .b{background:#fff;color:#0d0d12}
+article .o{background:none;color:inherit}
+section{padding-top:112px}
+.steps{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.steps div{background:var(--card);border-radius:24px;padding:28px}
+.steps b{display:block;font-size:1.5rem;line-height:1.2;margin-bottom:12px}
+.about{max-width:30ch;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.35}
+footer{margin-top:112px;background:var(--card);padding:80px 0 40px}
+footer small{display:block;font-size:1rem;margin-top:56px}
+.p{background:linear-gradient(135deg,#2b1a8f,#7b3ff2 55%,#e65cc5)}
+header h1{background:linear-gradient(100deg,#6a3df0,#e0479e 50%,#ff8a3d);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+body{background:radial-gradient(90% 600px at 80% 0,rgba(150,100,255,.2),transparent),var(--bg)}
+.grid{grid-template-columns:1fr;gap:32px}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px;color:#fff}
+article.c{background:linear-gradient(135deg,#8f1d5c,#d93a5e 55%,#f0743e)}
+article.l{background:linear-gradient(135deg,#064e5c,#0b7f7a 55%,#2b9e6a)}
+article.s{background:linear-gradient(135deg,#0c1445,#263a9e 55%,#1f7fc4)}
+.art{min-height:280px;border-radius:24px;background:rgba(255,255,255,.14);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;font-weight:800;font-size:1.3rem;padding:24px}
+.cw{display:grid;grid-template-columns:repeat(5,52px);gap:6px}
+.cw i{font-style:normal;background:#fff;color:#2b1a8f;border-radius:10px;height:52px;line-height:52px}
+.cw u{height:52px}
+.face{width:150px;height:150px;border-radius:50%;background:linear-gradient(#ffe29a,#ffb36b);color:#3a1020;font-size:3rem;line-height:1.1;padding-top:32px}
+.trip{background:#fff;color:#064e5c;border-radius:20px;padding:24px 28px;font-size:2rem;line-height:1.15;transform:rotate(-3deg)}
+.wave{display:flex;gap:8px;align-items:center;height:110px}
+.wave i{width:12px;border-radius:9px;background:#fff}
+.tech{grid-column:1/-1;background:rgba(0,0,0,.28);border-radius:24px;padding:28px}
+.tech b{display:block;font-size:1.4rem;margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tags span{border:2px solid rgba(255,255,255,.55);border-radius:99px;padding:6px 16px;font-size:1.05rem}
+/*v3*/
+header{padding-top:64px;padding-bottom:0}
+header p{margin-top:24px}
+section{padding-top:96px}
+h2{margin:0 0 32px}
+#work{padding-top:96px;scroll-margin-top:0}
+footer{margin-top:96px;padding:80px 0 40px}
+article{align-items:center}
+article h3{margin:0 0 16px}
+.p,article.c,article.l,article.s{background:linear-gradient(135deg,#1e1466,#4a2fc4 60%,#7b4ff0)}
+article.c,article.s{background:linear-gradient(135deg,#35197a,#6a35d0 60%,#a455e0)}
+header h1{background-image:linear-gradient(100deg,#4a2fc4,#8b4ff0 55%,#c062e0)}
+.cw i,.trip{color:#35197a}
+.face{background:linear-gradient(#fff,#d9ccff);color:#35197a}
+/*v4*/
+h1{font-size:clamp(2.6rem,7vw,5.8rem);max-width:15ch}
+.p,article.l{background:linear-gradient(135deg,#35197a,#8b2fc9 55%,#e0479e)}
+article.c,article.s{background:linear-gradient(135deg,#7a1763,#c42f86 55%,#f26aa8)}
+header h1{background-image:linear-gradient(100deg,#6a35d0,#c042b8 50%,#f0529c)}
+body{background:radial-gradient(90% 600px at 80% 0,rgba(240,90,170,.22),transparent),var(--bg)}
+.cw i,.trip,.face{color:#7a1763}
+.face{background:linear-gradient(#fff,#ffd3ea)}
+/*v5*/
+header{padding-top:128px}
+@media(max-width:600px){header{padding-top:80px}}
+</style></head><body>
+<nav class="w"><a href="#top">Katarzyna Szenajch</a><span class="row" style="margin:0;gap:24px"><a href="#work">Work</a><a href="#about">About me</a><a href="https://www.linkedin.com/in/szenajch/">LinkedIn</a></span></nav>
+<header class="w" id="top"><h1>I turn my ideas into products that work, by building with AI.</h1>
+<p>I’m Katarzyna, a Senior Product Manager. I spot opportunities for helpful, fun products and bring them to life.</p>
+<div class="row"><a class="b" href="#work">See what I’ve shipped</a><a class="b o" href="https://www.linkedin.com/in/szenajch/">Let’s connect</a></div></header>
+<main class="w">
+<h2 id="work">Things I’ve built</h2>
+<div class="grid">
+<article class="p"><div><h3>Learn with Crosswords</h3><p>Name a topic. Get a crossword. Solve it, grab a hint, then dig deeper with an AI tutor, in English or Polish.</p><div class="row"><a class="b" href="https://learn-with-crosswords.vercel.app/">Try it live</a><a class="b o" href="https://github.com/peploido/learn-with-crosswords">View code</a></div></div><div class="art" aria-hidden="true"><div class="cw"><i>L</i><i>E</i><i>A</i><i>R</i><i>N</i></div>Learn. Play. Repeat.</div><div class="tech"><b>Tech stack</b><p>Gemini writes each puzzle as structured JSON and powers the tutor.</p><div class="tags"><span>Next.js 15</span><span>React 19</span><span>TypeScript</span><span>Gemini API</span><span>Structured JSON</span></div></div></article>
+<article class="c"><div><h3>Career Buddy</h3><p>Your interview wingperson. It knows your CV and the role, grills you in mock interviews and talks back with honest feedback.</p><div class="row"><a class="b" href="https://career-buddy-beta.vercel.app/">Try it live</a><a class="b o" href="https://github.com/peploido/career-buddy">View code</a></div></div><div class="art" aria-hidden="true"><div class="face">• •<br>⌣</div>You’ve got this.</div><div class="tech"><b>Tech stack</b><p>Gemini coaches, ElevenLabs gives it a voice, and API keys stay server-side.</p><div class="tags"><span>Next.js 15</span><span>React</span><span>TypeScript</span><span>Gemini API</span><span>ElevenLabs</span><span>PDF and DOCX parsing</span></div></div></article>
+<article class="p"><div><h3>Moody Athlete</h3><p>A workout that matches your mood, energy, gear and the weather, plus a hands-free voice coach that keeps you moving.</p><div class="row"><a class="b" href="https://moody-athlete.vercel.app">Try it live</a><a class="b o" href="https://github.com/peploido/moody-athlete">View code</a></div></div><div class="art" aria-hidden="true"><div class="wave"><i style="height:30px"></i><i style="height:50px"></i><i style="height:70px"></i><i style="height:90px"></i><i style="height:110px"></i></div>Match your energy.</div><div class="tech"><b>Tech stack</b><p>Gemini builds the workout and coaches, ElevenLabs speaks, the browser listens and live weather shapes the plan.</p><div class="tags"><span>Next.js 15</span><span>React 19</span><span>TypeScript</span><span>Tailwind CSS</span><span>Gemini API</span><span>ElevenLabs</span><span>Web Speech API</span><span>Open-Meteo</span></div></div></article>
+<article class="l"><div><h3>Travel Essentials</h3><p>“Where are you going?” One answer unlocks documents, health, safety, money, weather and plugs. No more 12 open tabs.</p><div class="row"><a class="b" href="https://travel-essentials-theta.vercel.app/">Try it live</a><a class="b o" href="https://github.com/peploido/travel-essentials">View code</a></div></div><div class="art" aria-hidden="true"><div class="trip">Somewhere<br>wonderful.<br>☀ 22°</div></div><div class="tech"><b>Tech stack</b><p>Gemini or OpenAI builds the destination brief. Live data is kept apart from AI content, with fallbacks.</p><div class="tags"><span>Next.js 15</span><span>React 19</span><span>TypeScript</span><span>Gemini</span><span>OpenAI</span><span>Open-Meteo</span><span>NBP</span><span>REST Countries</span></div></div></article>
+<article class="s"><div><h3>Genius Loci</h3><p>Don’t just look at a place. Feel it: street views, soundscapes and an AI local who tells you what’s up.</p><div class="row"><a class="b" href="https://github.com/peploido/genius-loci">View code</a></div></div><div class="art" aria-hidden="true"><div class="wave"><i style="height:30px"></i><i style="height:60px"></i><i style="height:100px"></i><i style="height:45px"></i><i style="height:80px"></i><i style="height:110px"></i><i style="height:55px"></i><i style="height:90px"></i><i style="height:35px"></i></div>A place has a voice.</div><div class="tech"><b>Tech stack</b><p>A Gemini local guides you over Mapillary imagery and YouTube soundscapes.</p><div class="tags"><span>Gemini 3.5 Flash Lite</span><span>Mapillary API</span><span>YouTube soundscapes</span></div></div></article>
+</div>
+<section id="about"><h2>About me</h2><p class="about">15+ years building B2B SaaS, platforms and mobile apps, from the first idea to a product people pay for.</p>
+<div class="steps" style="margin-top:32px">
+<div><b>Zero to one</b>I validate demand, shape the MVP and find product-market fit.</div>
+<div><b>Pricing and launch</b>I set pricing and packaging and take products to market with sales and marketing.</div>
+<div><b>Growth</b>I grow adoption through product-led moves, onboarding and A/B testing.</div>
+<div><b>People</b>I’ve led and mentored product managers and designers.</div></div>
+<p style="margin-top:32px;max-width:60ch">I decide what to build from customer conversations and data. After hours, I build AI solutions of my own, because the best way to understand a technology is to ship with it.</p></section>
+</main>
+<footer><div class="w"><h2>Got a big idea? Let’s build it.</h2><div class="row"><a class="b" href="https://www.linkedin.com/in/szenajch/">Get in touch</a><a class="b o" href="https://github.com/peploido">GitHub</a></div><small>© 2026 Katarzyna Szenajch</small></div></footer>
+</body></html>
